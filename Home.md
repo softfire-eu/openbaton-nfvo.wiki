@@ -1,0 +1,113 @@
+Welcome to the openbaton-nfvo wiki!
+
+## Example Descriptors 
+
+### empty Ubuntu 14.04 all in one
+
+```json
+{
+  "name":"ubuntu14-generic-test",
+  "vendor":"FOKUS",
+  "version":"1.1",
+  "vld":[
+    {
+      "name":"softfire-internal"
+    }
+  ],
+  "vnfd":[
+    {
+      "name":"ubuntu14-test-generic-vnfd",
+      "vendor":"FOKUS",
+      "version":"1.1",
+      "lifecycle_event":[
+      ],
+      "vdu":[
+        {
+          "vm_image":[
+            "Ubuntu-14.04"
+          ],
+          "scale_in_out":1,
+          "vnfc":[
+            {
+              "connection_point":[
+               {
+                "floatingIp":"random",
+                 "virtual_link_reference":"softfire-internal"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_link":[
+        {
+          "name":"softfire-internal"
+        }
+      ],
+      "deployment_flavour":[
+        {
+          "flavour_key":"m1.small"
+        }
+      ],
+      "type":"client",
+      "endpoint":"generic",
+      "vnfPackageLocation":"https://github.com/openbaton/vnf-scripts.git"
+    }],
+    "vnf_dependency":[]
+}
+```
+
+### empty Ubuntu 16.04 all in on descriptor
+
+```json
+{
+  "name":"ubuntu16-test",
+  "vendor":"FOKUS",
+  "version":"1.1",
+  "vld":[
+    {
+      "name":"softfire-internal"
+    }
+  ],
+  "vnfd":[
+    {
+      "name":"ubuntu16-test-vnfd",
+      "vendor":"FOKUS",
+      "version":"1.0",
+      "lifecycle_event":[
+      ],
+      "vdu":[
+        {
+          "vm_image":[
+            "Ubuntu-16.04"
+          ],
+          "scale_in_out":1,
+          "vnfc":[
+            {
+              "connection_point":[
+               {
+                "floatingIp":"random",
+                 "virtual_link_reference":"softfire-internal"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_link":[
+        {
+          "name":"softfire-internal"
+        }
+      ],
+      "deployment_flavour":[
+        {
+          "flavour_key":"m1.small"
+        }
+      ],
+      "type":"client",
+      "endpoint":"generic",
+      "vnfPackageLocation":"https://github.com/openbaton/vnf-scripts.git"
+    }],
+    "vnf_dependency":[]
+}
+```
